@@ -1,0 +1,1 @@
+"""LanTalk microphone diagnostics."""

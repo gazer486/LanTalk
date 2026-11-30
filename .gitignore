@@ -1,0 +1,30 @@
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.hermes/
+
+# Generated packages and diagnostic data
+*.zip
+logs/
+*.log
+*.log.*
+*.wav
+*.pcm
+
+# OS/editor metadata
+.DS_Store
+.idea/
+.vscode/
